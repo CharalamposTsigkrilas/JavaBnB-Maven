@@ -1,23 +1,23 @@
 package javabnb;
 
-public class Owners extends Users{
+public class Owners extends Users {
     private String address;
 
     public Owners() {
-        super();        
+        super();
     }
 
     public String getAddress() {
         return address;
     }
 
-    public void setAddress(String address) {                
+    public void setAddress(String address) {
         this.address = address;
     }
 
     @Override
     public void setIDnumber(String IDnumber) {
-        super.setIDnumber(IDnumber); 
+        super.setIDnumber(IDnumber);
     }
 
     @Override
@@ -32,7 +32,7 @@ public class Owners extends Users{
 
     @Override
     public String getName() {
-        return super.getName(); 
+        return super.getName();
     }
 
     @Override
@@ -42,21 +42,21 @@ public class Owners extends Users{
 
     @Override
     public void setAFM() {
-        super.setAFM(); 
+        super.setAFM();
     }
 
     @Override
     public void setWhatUser(String whatUser) {
-        super.setWhatUser(whatUser); 
+        super.setWhatUser(whatUser);
     }
 
     @Override
     public String getWhatUser() {
         return super.getWhatUser();
     }
-    
+
     @Override
     public void dataForNewUser() {
-        super.dataForNewUser(); 
-    }  
+        super.dataForNewUser();
+    }
 }

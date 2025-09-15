@@ -1,6 +1,6 @@
 package javabnb;
 
-public class Tenants extends Users{
+public class Tenants extends Users {
     private String email;
 
     public Tenants() {
@@ -18,10 +18,10 @@ public class Tenants extends Users{
     public void setEmail(String email) {
         this.email = email;
     }
-    
+
     @Override
     public void setIDnumber(String IDnumber) {
-        super.setIDnumber(IDnumber); 
+        super.setIDnumber(IDnumber);
     }
 
     @Override
@@ -36,7 +36,7 @@ public class Tenants extends Users{
 
     @Override
     public String getName() {
-        return super.getName(); 
+        return super.getName();
     }
 
     @Override
@@ -46,21 +46,21 @@ public class Tenants extends Users{
 
     @Override
     public void setAFM() {
-        super.setAFM(); 
+        super.setAFM();
     }
 
     @Override
     public void setWhatUser(String whatUser) {
-        super.setWhatUser(whatUser); 
+        super.setWhatUser(whatUser);
     }
 
     @Override
     public String getWhatUser() {
         return super.getWhatUser();
     }
-    
+
     @Override
     public void dataForNewUser() {
-        super.dataForNewUser(); 
-    }       
+        super.dataForNewUser();
+    }
 }

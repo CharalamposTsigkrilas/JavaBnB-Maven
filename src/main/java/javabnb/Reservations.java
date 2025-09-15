@@ -24,13 +24,13 @@ public class Reservations {
         this.AFM = AFM;
         this.start = start;
         this.end = end;
-        this.reservYear=reservYear;
-        this.municipality=municipality;
-        this.uniqueIDnumber=uniqueIDnumber;
-        this.daysDuration=daysDuration;
-        this.StartDate=StartDate;
-        this.EndDate=EndDate;
-        
+        this.reservYear = reservYear;
+        this.municipality = municipality;
+        this.uniqueIDnumber = uniqueIDnumber;
+        this.daysDuration = daysDuration;
+        this.StartDate = StartDate;
+        this.EndDate = EndDate;
+
     }
 
     public String getAFM() {
@@ -62,7 +62,7 @@ public class Reservations {
     }
 
     public void setReservationCode(int fiveDigit) {
-        reservationCode=municipality.substring(0,2)+"-"+reservYear+"-"+String.format("%05d",fiveDigit);
+        reservationCode = municipality.substring(0, 2) + "-" + reservYear + "-" + String.format("%05d", fiveDigit);
     }
 
     public int getReservYear() {
@@ -123,5 +123,5 @@ public class Reservations {
 
     public void setEndDate(String EndDate) {
         this.EndDate = EndDate;
-    }    
+    }
 }
