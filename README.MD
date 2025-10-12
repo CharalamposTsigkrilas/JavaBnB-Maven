@@ -1,11 +1,11 @@
 ### Clean & Build
 
 ```sh
-mvn clean package
+ant clean jar
 ```
 
 ### Run
 
 ```sh
-java -jar target/JavaBnB-1.0.jar
+java -jar dist/JavaBnB.jar
 ```
